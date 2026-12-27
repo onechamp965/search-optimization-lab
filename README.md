@@ -22,3 +22,13 @@ python3 -m unittest discover -s tests -v
 ```
 
 기록은 브라우저에 저장됩니다. 검색 결과를 자동 수집하지 않으며 점검 점수는 실제 순위를 보장하지 않습니다.
+
+## 화면 미리보기
+
+### Search Content Lab 예시 점검 화면
+
+![Search Content Lab 예시 점검 화면](docs/images/search-content-lab-preview.png)
+
+### AI Search Benchmark 가상 데이터 화면
+
+![AI Search Benchmark 가상 데이터 화면](docs/images/ai-search-benchmark-preview.png)
