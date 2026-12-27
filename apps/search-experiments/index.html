@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>검색 최적화 실험 워크스페이스</title>
+  <link rel="stylesheet" href="./workspace.css">
+  <script src="./store.js" defer></script>
+  <script src="./workspace.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <a href="/">← 실험 홈</a>
+    <header>
+      <p class="kicker">AI SEARCH EXPERIMENTS</p>
+      <h1>검색 최적화 실험실</h1>
+      <p>콘텐츠 버전과 검색 관찰을 연결하고, 같은 조건의 변화를 보고서로 정리합니다.</p>
+    </header>
+    <section class="panel">
+      <h2>실험 만들기</h2>
+      <form id="create">
+        <label for="name">실험 이름</label><input id="name" required maxlength="100" placeholder="하이텔 GO 검색 노출">
+        <label for="site">대상 사이트 URL</label><input id="site" type="url" required placeholder="https://hitelgo.com/">
+        <label for="queries">검색어 목록</label><textarea id="queries" rows="3" maxlength="1000" placeholder="hitelgo&#10;하이텔 GO"></textarea>
+        <button type="submit">실험 생성</button>
+        <button id="hitel-example" type="button">하이텔 실험 입력 예시</button>
+      </form>
+      <p class="hint">실험과 콘텐츠 버전은 현재 브라우저에 저장됩니다. 보고서를 내보내 기록을 보관하세요.</p>
+      <div class="actions">
+        <button id="backup" type="button">실험 데이터 백업</button>
+      </div>
+      <label for="restore">백업 JSON 가져오기</label><input id="restore" type="file" accept=".json,application/json">
+    </section>
+    <section class="panel">
+      <h2>실험 대시보드</h2>
+      <label for="experiment">실험 선택</label><select id="experiment"></select>
+      <p id="status" role="status" aria-live="polite"></p>
+      <div id="dashboard" hidden>
+        <div class="actions">
+          <a id="lab-link" class="button">콘텐츠 분석·버전 저장</a>
+          <a id="benchmark-link" class="button">검색 관찰 기록</a>
+          <button id="report" type="button">실험 보고서 내보내기</button>
+        </div>
+        <h3>콘텐츠 버전</h3>
+        <div id="versions"></div>
+        <h3>노출 관찰 집계</h3>
+        <p class="hint">입력된 관찰 중 일반 검색 노출과 AI 출처 표시의 비율입니다. 측정 범위와 표본 수를 함께 확인하세요.</p>
+        <div id="rates"></div>
+        <h3>콘텐츠 반영 전후 비교</h3>
+        <p class="hint">연속된 두 버전의 반영일을 기준으로 동일 검색 조건의 기록을 비교합니다.</p>
+        <label for="before-version">이전 버전</label><select id="before-version"></select>
+        <label for="after-version">이후 버전</label><select id="after-version"></select>
+        <div id="version-comparison" aria-live="polite"></div>
+        <h3>AI와 사람의 평가 일치</h3>
+        <p class="hint">두 평가가 모두 있는 버전만 집계합니다. 일치율은 평가의 정확도를 뜻하지 않습니다.</p>
+        <div id="agreement"></div>
+        <h3>동일 조건 순위 추세</h3>
+        <label for="series">검색 조건 선택</label><select id="series"></select>
+        <div id="chart"></div>
+        <h3>관찰 기록</h3>
+        <div id="observations"></div>
+        <p class="hint">순위 변화의 원인을 콘텐츠 수정으로 단정할 수 없습니다. 지역·로그인 환경·확인 범위가 같은 기록을 비교하세요.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,36 @@
+:root { font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; color: #17243b; background: #f3f6fb; line-height: 1.6; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+.shell { width: min(1120px, calc(100% - 36px)); margin: 28px auto 60px; }
+.back { color: #2859c4; font-weight: 650; text-decoration: none; }
+header { margin: 24px 0; padding: clamp(24px, 5vw, 48px); border-radius: 20px; background: linear-gradient(125deg, #111c35, #304878); color: #f4f7ff; }
+h1, h2, p { margin: 0; }
+h1 { font-size: clamp(32px, 6vw, 58px); line-height: 1.2; letter-spacing: -.05em; }
+h2 { font-size: 22px; }
+.kicker { color: #a9c2ff; font-size: 12px; font-weight: 750; letter-spacing: .12em; margin-bottom: 10px; }
+header h1 + p { margin-top: 12px; color: #d5e1f9; }
+.layout { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: 16px; align-items: start; }
+form, .dashboard { background: white; border: 1px solid #d3ddeb; border-radius: 16px; padding: clamp(18px, 3vw, 30px); min-width: 0; }
+label { display: block; margin: 14px 0 5px; font-size: 14px; font-weight: 700; }
+input, select, textarea { width: 100%; border: 1px solid #b9c8db; border-radius: 8px; padding: 10px 12px; font: inherit; color: inherit; background: #fbfcff; }
+textarea { resize: vertical; }
+button { margin-top: 14px; border: 0; border-radius: 8px; background: #2859c4; color: white; padding: 10px 15px; font: inherit; font-weight: 700; cursor: pointer; }
+button.secondary, button.delete { background: #eaf0fc; color: #24498f; }
+button.delete { padding: 4px 10px; margin: 5px 0 0; font-size: 13px; }
+:focus-visible { outline: 3px solid #5683e4; outline-offset: 2px; }
+.hint, #message { margin-top: 10px; font-size: 13px; color: #52627a; }
+.metrics { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 14px; }
+.metric { padding: 12px; border-radius: 10px; background: #edf3ff; }
+.metric strong, .metric span { display: block; }
+.metric strong { font-size: 24px; color: #2859c4; }
+.metric span { font-size: 12px; }
+.breakdown { margin-top: 12px; font-size: 13px; }
+.breakdown p { padding: 5px 0; border-bottom: 1px solid #d3ddeb; }
+.trends { margin-top: 18px; padding: 12px; border-radius: 10px; background: #f1f5ff; }
+.trends h3 { margin: 0; font-size: 17px; }
+.trend { margin-top: 10px; padding-top: 8px; border-top: 1px solid #d3ddeb; overflow-wrap: anywhere; font-size: 14px; }
+.record { margin-top: 12px; padding: 12px 0; border-top: 1px solid #d3ddeb; overflow-wrap: anywhere; }
+.record h3 { margin: 0; font-size: 16px; }
+.record p { font-size: 14px; color: #52627a; }
+[hidden] { display: none !important; }
+@media (max-width: 760px) { .layout { grid-template-columns: 1fr; } }

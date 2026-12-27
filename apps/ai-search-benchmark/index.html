@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Google과 AI 검색에서 관찰한 사이트 노출과 인용을 기록하고 비교하는 실습 도구입니다.">
+  <title>AI Search Benchmark — 검색 노출 기록</title>
+  <link rel="stylesheet" href="./benchmark.css">
+  <script src="../search-experiments/store.js" defer></script>
+  <script src="./benchmark.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <a class="back" href="/">← 실험 홈</a>
+    <a class="back" href="../search-experiments/index.html"> · 실험 워크스페이스</a>
+    <header>
+      <p class="kicker">SEARCH VISIBILITY · RESEARCH TOOL</p>
+      <h1>AI Search Benchmark</h1>
+      <p>같은 질문을 여러 검색 서비스에서 확인하고, 사이트 노출과 AI 답변의 출처 표시를 기록합니다.</p>
+    </header>
+    <div class="layout">
+      <form id="record-form">
+        <h2>관찰 기록 추가</h2>
+        <label for="linked-experiment">연결할 실험</label><select id="linked-experiment"><option value="">독립 기록</option></select>
+        <label for="linked-version">콘텐츠 버전</label><select id="linked-version"><option value="">버전 미지정</option></select>
+        <label for="query">검색어 또는 질문</label>
+        <input id="query" required maxlength="250" placeholder="예 · hitelgo">
+        <label for="provider">서비스</label>
+        <select id="provider"><option>Google</option><option>Naver</option><option>ChatGPT</option><option>Gemini</option><option>Perplexity</option></select>
+        <label for="date">확인 날짜</label>
+        <input id="date" type="date" required>
+        <label for="target">대상 사이트 URL</label>
+        <input id="target" type="url" required placeholder="https://hitelgo.com/">
+        <label for="outcome">관찰 결과</label>
+        <select id="outcome"><option value="organic">일반 검색 결과 노출</option><option value="citation">AI 답변에 출처 표시</option><option value="absent">확인 범위에서 미노출</option></select>
+        <div id="rank-field">
+          <label for="rank">일반 검색 순위</label>
+          <input id="rank" type="number" min="1" max="1000" required placeholder="예 · 2">
+        </div>
+        <label for="region">측정 지역</label>
+        <input id="region" maxlength="80" placeholder="예 · 대한민국 서울">
+        <label for="session">로그인 환경</label>
+        <select id="session"><option value="">선택 안 함</option><option value="signed-in">로그인</option><option value="signed-out">로그아웃</option><option value="unknown">확인 불가</option></select>
+        <label for="scope">확인 범위</label>
+        <input id="scope" maxlength="80" placeholder="예 · 일반 결과 상위 10개">
+        <label for="notes">측정 환경과 메모</label>
+        <textarea id="notes" rows="3" maxlength="1000" placeholder="지역, 로그인 여부, 확인 범위 등을 기록하세요."></textarea>
+        <p class="hint">직접 확인한 결과를 입력하세요. 이 도구는 검색을 자동 실행하지 않습니다. 기록은 현재 브라우저에 저장됩니다.</p>
+        <button type="submit">기록 저장</button>
+      </form>
+      <section class="dashboard" aria-labelledby="dashboard-title">
+        <h2 id="dashboard-title">관찰 대시보드</h2>
+        <p id="demo-notice" class="hint" hidden>예시 모드입니다. 가상의 기록이며 변경 내용은 저장하지 않습니다.</p>
+        <div id="metrics" class="metrics"></div>
+        <p class="hint">집계는 입력한 기록 기준입니다. 일반 검색 순위와 AI 출처 표시는 별도로 해석하세요.</p>
+        <div id="breakdown" class="breakdown" aria-label="서비스별 기록 집계"></div>
+        <section class="trends" aria-labelledby="trend-title">
+          <h3 id="trend-title">동일 조건 변화</h3>
+          <p class="hint">검색어, 서비스, 대상, 지역, 로그인 환경, 확인 범위가 같은 서로 다른 날짜의 기록을 비교합니다.</p>
+          <div id="trend-list"></div>
+        </section>
+        <label for="filter">검색어 필터</label>
+        <input id="filter" placeholder="기록에서 검색어 찾기">
+        <p id="message" role="status" aria-live="polite"></p>
+        <div id="records"></div>
+        <button type="button" id="download" class="secondary">기록 JSON 내보내기</button>
+        <label for="import">JSON 기록 가져오기</label>
+        <input id="import" type="file" accept=".json,application/json">
+      </section>
+    </div>
+  </main>
+</body>
+</html>
