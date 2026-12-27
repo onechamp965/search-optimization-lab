@@ -1,6 +1,6 @@
 # Search Optimization Lab
 
-SEO·AEO·GEO 콘텐츠를 점검하고, 검색 관찰을 기록해 같은 조건의 변화를 비교하는 브라우저 도구 모음입니다.
+SEO·AEO·GEO 콘텐츠를 점검하고, 검색 관찰을 기록해 같은 조건의 변화를 비교하는 브라우저 도구 모음입니다. Evidence Lab은 제공한 텍스트에서 근거를 찾고 답변과 사람의 평가를 기록합니다.
 
 [포트폴리오](https://chae-junhyeok-public-portfolio.vercel.app/#projects) · [검색 실험 워크스페이스](https://chae-junhyeok-public-portfolio.vercel.app/apps/search-experiments/index.html)
 
@@ -8,6 +8,7 @@ SEO·AEO·GEO 콘텐츠를 점검하고, 검색 관찰을 기록해 같은 조�
 
 | 도구 | 목적 | 주요 기능 |
 | --- | --- | --- |
+| [Evidence Lab](apps/evidence-lab/) | 근거 기반 답변 실험 | 텍스트 검색, 선택적 AI 답변, 사람의 평가 기록 |
 | [Search Content Lab](apps/search-content-lab/) | 콘텐츠 구조 점검 | 제목·설명·질문·본문 점검, 근거 표현 표시, 수정 전후 비교와 Markdown 내보내기 |
 | [AI Search Benchmark](apps/ai-search-benchmark/) | 검색 관찰 기록 | 검색 서비스별 수동 기록, 조건별 추세, JSON 가져오기와 내보내기 |
 | [Search Experiments](apps/search-experiments/) | 실험 연결 | 실험·콘텐츠 버전·검색 관찰과 사람 및 모델 평가 기록 연결 |
@@ -40,3 +41,9 @@ uvicorn server:app --host 127.0.0.1 --port 8000
 ### AI Search Benchmark · 가상 기록
 
 ![AI Search Benchmark 가상 데이터 화면](docs/images/ai-search-benchmark-preview.png)
+
+### Evidence Lab · 가상 문서 검색
+
+![Evidence Lab 예시 화면](docs/images/evidence-lab-preview.png)
+
+Evidence Lab의 기본 검색은 단어 일치 방식이며 AI 답변에는 서버 모델 설정과 사용자 동의가 필요합니다. 평가는 브라우저에 저장됩니다.
