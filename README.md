@@ -8,7 +8,7 @@ SEO·AEO·GEO 콘텐츠를 점검하고, 검색 관찰을 기록해 같은 조�
 
 | 도구 | 목적 | 주요 기능 |
 | --- | --- | --- |
-| [Evidence Lab](apps/evidence-lab/) | 근거 기반 답변 실험 | 텍스트 검색, 선택적 AI 답변, 사람의 평가 기록 |
+| [Evidence Lab](apps/evidence-lab/) | 근거 기반 답변 실험 | 텍스트 검색, 선택적 AI 근거 선택, 사람의 평가 기록 |
 | [Search Content Lab](apps/search-content-lab/) | 콘텐츠 구조 점검 | 제목·설명·질문·본문 점검, 근거 표현 표시, 수정 전후 비교와 Markdown 내보내기 |
 | [AI Search Benchmark](apps/ai-search-benchmark/) | 검색 관찰 기록 | 검색 서비스별 수동 기록, 조건별 추세, JSON 가져오기와 내보내기 |
 | [Search Experiments](apps/search-experiments/) | 실험 연결 | 실험·콘텐츠 버전·검색 관찰과 사람 및 모델 평가 기록 연결 |
