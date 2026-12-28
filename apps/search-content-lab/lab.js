@@ -279,10 +279,10 @@ if (typeof document !== "undefined") {
   });
   field("example").addEventListener("click", () => {
     invalidate();
-    field("title").value = "하이텔 GO 도우미 사용법";
-    field("description").value = "하이텔 GO 도우미에서 질문으로 메뉴를 찾고 직접 이동하는 방법을 안내합니다.";
-    field("question").value = "하이텔 메뉴는 어떻게 찾나요?";
-    field("body").value = "# 하이텔 GO 도우미 사용법\n하이텔 메뉴는 웹 메뉴 찾기에서 질문을 입력해 찾습니다. 추천된 메뉴 번호를 확인한 뒤 하이텔 화면에서 직접 선택하세요.\n확인일 2026-12-27\n참고 https://hitelgo.com/hitel-guide";
+    field("title").value = "예시 서비스 GO 도우미 사용법";
+    field("description").value = "예시 서비스 GO 도우미에서 질문으로 메뉴를 찾고 직접 이동하는 방법을 안내합니다.";
+    field("question").value = "예시 서비스 메뉴는 어떻게 찾나요?";
+    field("body").value = "# 예시 서비스 GO 도우미 사용법\n예시 서비스 메뉴는 웹 메뉴 찾기에서 질문을 입력해 찾습니다. 추천된 메뉴 번호를 확인한 뒤 예시 서비스 화면에서 직접 선택하세요.\n확인일 2026-12-27\n참고 https://example.org/";
     form.requestSubmit();
   });
   baselineButton.addEventListener("click", () => {

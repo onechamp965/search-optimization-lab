@@ -2,7 +2,7 @@ const test = require("node:test");
 const assert = require("node:assert/strict");
 const { normalizeRecord, comparableTrends, summarizeRecords } = require("./benchmark.js");
 const base = {
-  query: "hitelgo", provider: "Google", target: "https://example.org/",
+  query: "example-service", provider: "Google", target: "https://example.org/",
   date: "2026-12-20", outcome: "organic", rank: 4,
   region: "서울", session: "signed-out", scope: "상위 10개"
 };

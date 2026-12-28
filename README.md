@@ -36,11 +36,9 @@ uvicorn server:app --host 127.0.0.1 --port 8000
 
 ### Search Content Lab · 예시 콘텐츠 점검
 
-![Search Content Lab 예시 점검 화면](docs/images/search-content-lab-preview.png)
 
 ### AI Search Benchmark · 가상 기록
 
-![AI Search Benchmark 가상 데이터 화면](docs/images/ai-search-benchmark-preview.png)
 
 ### Evidence Lab · 가상 문서 검색
 

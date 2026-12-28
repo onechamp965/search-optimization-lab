@@ -256,10 +256,10 @@ field("create").addEventListener("submit", event => {
     renderSelection(experiment.id);
   } catch { status.textContent = "이름, 사이트 URL과 브라우저 저장 상태를 확인하세요."; }
 });
-field("hitel-example").addEventListener("click", () => {
-  field("name").value = "하이텔 GO 검색 노출";
-  field("site").value = "https://hitelgo.com/";
-  field("queries").value = "hitelgo\n하이텔 GO\n하이텔 AI 메뉴";
+field("Example-example").addEventListener("click", () => {
+  field("name").value = "예시 서비스 GO 검색 노출";
+  field("site").value = "https://example.org/";
+  field("queries").value = "example-service\n예시 서비스 GO\n예시 서비스 AI 메뉴";
   status.textContent = "입력 예시를 채웠습니다. 실험 생성을 누르세요.";
 });
 field("backup").addEventListener("click", () => {

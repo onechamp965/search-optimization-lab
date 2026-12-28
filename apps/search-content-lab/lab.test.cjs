@@ -7,10 +7,10 @@ test("empty content has no fulfilled checks", () => {
 });
 test("checks expose evidence and suggestions", () => {
   const results = evaluateContent({
-    title: "하이텔 GO 도우미 사용법",
-    description: "하이텔 GO 도우미에서 질문으로 메뉴를 찾는 방법을 안내합니다.",
-    question: "하이텔 메뉴는 어떻게 찾나요?",
-    body: "# 하이텔 GO 도우미 사용법\n하이텔 메뉴는 어떻게 찾나요?\n확인일 2026-12-27\n참고 https://example.org/"
+    title: "예시 서비스 GO 도우미 사용법",
+    description: "예시 서비스 GO 도우미에서 질문으로 메뉴를 찾는 방법을 안내합니다.",
+    question: "예시 서비스 메뉴는 어떻게 찾나요?",
+    body: "# 예시 서비스 GO 도우미 사용법\n예시 서비스 메뉴는 어떻게 찾나요?\n확인일 2026-12-27\n참고 https://example.org/"
   });
   assert.deepEqual(results.map(group => group.passed), [4, 4, 4]);
   assert.equal(results[2].checks[0].evidence, "https://example.org/");

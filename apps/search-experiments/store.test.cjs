@@ -21,7 +21,7 @@ test("version comparison matches conditions, windows and daily observations", ()
     { id: "a", publishedOn: "2026-12-01" }, { id: "b", publishedOn: "2026-12-10" },
     { id: "c", publishedOn: "2026-12-20" }
   ] };
-  const base = { experimentId: "e", provider: "Google", query: "hitelgo", target: "https://hitelgo.com/",
+  const base = { experimentId: "e", provider: "Google", query: "example-service", target: "https://example.org/",
     region: "서울", session: "signed-out", scope: "상위 10개" };
   const result = compareVersions(experiment, [
     { ...base, versionId: "a", date: "2026-12-02", outcome: "absent" },
